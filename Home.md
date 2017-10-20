@@ -1,0 +1,1 @@
+Welcome to the wiki for the unofficial Lodestone API. Detailed information for each endpoint can be accessed through the links on the side of this page.
