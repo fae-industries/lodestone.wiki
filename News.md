@@ -22,12 +22,12 @@ GET http://localhost:9292/news/topics
 ```json
 [
     {
-        "id": "ebdecd69602bbfb3777756c786286dd261dd1196",
-        "url": "http://na.finalfantasyxiv.com//lodestone/topics/detail/ebdecd69602bbfb3777756c786286dd261dd1196",
-        "title": "FFXIV and Yoshi-P Coming to London for a Pop-Up Experience!",
-        "time": "2017-10-19 06:00:00 -0400",
-        "image": "https://img.finalfantasyxiv.com/t/ebdecd69602bbfb3777756c786286dd261dd1196.png?1508460709",
-        "description": "We are pleased to announce that a limited-time Pop-up Experience will be opening in London, UK, celebrating the 30th Anniversary of the FINAL FANTASY series! "
+        "id": "aee832c2c57456a26f36531c78380e74202d0d75",
+        "url": "http://na.finalfantasyxiv.com//lodestone/topics/detail/aee832c2c57456a26f36531c78380e74202d0d75",
+        "title": "Patch 4.11 Notes",
+        "time": "2017-10-24T05:00:00Z",
+        "image": "https://img.finalfantasyxiv.com/t/aee832c2c57456a26f36531c78380e74202d0d75.png?1508821611",
+        "description": "Patch 4.11 is now live, and brings the very first Ultimate difficulty high-end duty, The Unending Coil of Bahamut (Ultimate)!"
     }
 ]
 ```
@@ -39,10 +39,10 @@ GET http://localhost:9292/news/updates
 ```json
 [
     {
-        "id": "1ea97d0fcc41768a13cdeef21bffa96a1042b1d5",
-        "url": "http://na.finalfantasyxiv.com/lodestone/news/detail/1ea97d0fcc41768a13cdeef21bffa96a1042b1d5",
-        "title": "FINAL FANTASY XIV Updated (Oct. 12)",
-        "time": "2017-10-12 03:25:00 -0400"
+        "id": "90cefb212990bede36843a62d824b62533fd843e",
+        "url": "http://na.finalfantasyxiv.com/lodestone/news/detail/90cefb212990bede36843a62d824b62533fd843e",
+        "title": "FINAL FANTASY XIV Updated (Oct. 27)",
+        "time": "2017-10-27T09:10:38Z"
     }
 ]
 ```
@@ -72,12 +72,10 @@ GET http://localhost:9292/news/subscribe?url=https://discordapp.com/api/webhooks
 
 ```json
 {
-    "subscriptions": {
-        "topics": true,
-        "notices": true,
-        "maintenance": true,
-        "updates": true,
-        "status": true
-    }
+    "topics": true,
+    "notices": true,
+    "maintenance": true,
+    "updates": true,
+    "status": true
 }
 ```
