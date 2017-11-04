@@ -1,7 +1,7 @@
 ## Latest News
 
 ```
-GET http://localhost:9292/news/:category
+GET http://lodestone.raelys.com/news/:category
 ```
 
 ### Description
@@ -16,7 +16,7 @@ Returns the latest news for the given category. Available categories include:
 ### Examples
 
 ```
-GET http://localhost:9292/news/topics
+GET http://lodestone.raelys.com/news/topics
 ```
 
 ```json
@@ -33,7 +33,7 @@ GET http://localhost:9292/news/topics
 ```
 
 ```
-GET http://localhost:9292/news/updates
+GET http://lodestone.raelys.com/news/updates
 ```
 
 ```json
@@ -50,7 +50,7 @@ GET http://localhost:9292/news/updates
 ## Subscribe
 
 ```
-GET http://localhost:9292/news/subscribe
+GET http://lodestone.raelys.com/news/subscribe
 ```
 
 ### Query Parameters
@@ -67,7 +67,7 @@ GET http://localhost:9292/news/subscribe
 ### Examples
 
 ```
-GET http://localhost:9292/news/subscribe?url=https://discordapp.com/api/webhooks/ID/TOKEN&topics=1&notices=1&maintenance=1&updates=1&status=1
+GET http://lodestone.raelys.com/news/subscribe?url=https://discordapp.com/api/webhooks/ID/TOKEN&topics=1&notices=1&maintenance=1&updates=1&status=1
 ```
 
 ```json
