@@ -50,6 +50,46 @@ GET http://lodestone.raelys.com/news/updates
 ## Subscribe
 
 ```
+POST http://lodestone.raelys.com/news/subscribe
+```
+
+* Requires a JSON body
+
+### Examples
+
+#### Request
+
+```
+POST http://lodestone.raelys.com/news/subscribe
+```
+
+```json
+{
+  "url": "https://discordapp.com/api/webhooks/ID/TOKEN",
+  "topics": 1,
+  "notices": 0,
+  "maintenance": 1,
+  "updates": 1,
+  "status": 0
+}
+```
+
+#### Response
+
+```json
+{
+    "topics": true,
+    "notices": false,
+    "maintenance": true,
+    "updates": true,
+    "status": false
+}
+```
+
+
+## Subscription Status
+
+```
 GET http://lodestone.raelys.com/news/subscribe
 ```
 
@@ -58,16 +98,11 @@ GET http://lodestone.raelys.com/news/subscribe
 | Parameter | Description |
 | --------- | ----------- |
 | url | Discord webhook URL |
-| topics | **1** to subscribe, **0** to unsubscribe |
-| notices | **1** to subscribe, **0** to unsubscribe |
-| maintenance | **1** to subscribe, **0** to unsubscribe |
-| updates | **1** to subscribe, **0** to unsubscribe |
-| status | **1** to subscribe, **0** to unsubscribe |
 
 ### Examples
 
 ```
-GET http://lodestone.raelys.com/news/subscribe?url=https://discordapp.com/api/webhooks/ID/TOKEN&topics=1&notices=1&maintenance=1&updates=1&status=1
+GET http://lodestone.raelys.com/news/subscribe?url=https://discordapp.com/api/webhooks/ID/TOKEN
 ```
 
 ```json
