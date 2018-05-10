@@ -12,6 +12,7 @@ Returns the latest news for the given category. Available categories include:
 * Maintenance
 * Updates
 * Status
+* Developers
 
 ### Examples
 
@@ -70,7 +71,8 @@ POST http://lodestone.raelys.com/news/subscribe
   "notices": 0,
   "maintenance": 1,
   "updates": 1,
-  "status": 0
+  "status": 0,
+  "developers": 1
 }
 ```
 
@@ -82,7 +84,8 @@ POST http://lodestone.raelys.com/news/subscribe
     "notices": false,
     "maintenance": true,
     "updates": true,
-    "status": false
+    "status": false,
+    "developers": true
 }
 ```
 
@@ -111,6 +114,7 @@ GET http://lodestone.raelys.com/news/subscribe?url=https://discordapp.com/api/we
     "notices": true,
     "maintenance": true,
     "updates": true,
-    "status": true
+    "status": true,
+    "developers": true
 }
 ```
