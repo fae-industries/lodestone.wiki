@@ -1,7 +1,7 @@
 ## Latest News
 
 ```
-GET http://lodestone.raelys.com/news/:category
+GET http://na.lodestone.raelys.com/news/:category
 ```
 
 ### Description
@@ -14,10 +14,21 @@ Returns the latest news for the given category. Available categories include:
 * Status
 * Developers
 
+### Localization
+Data is available for each category in all of the locales supported by the official Lodestone:
+
+* NA
+* EU
+* FR
+* DE
+* JP
+
+All of the examples below use the NA locale. To use a different locale, simply replace `na` in the request URL with your preferred locale.
+
 ### Examples
 
 ```
-GET http://lodestone.raelys.com/news/topics
+GET http://na.lodestone.raelys.com/news/topics
 ```
 
 ```json
@@ -34,7 +45,7 @@ GET http://lodestone.raelys.com/news/topics
 ```
 
 ```
-GET http://lodestone.raelys.com/news/updates
+GET http://na.lodestone.raelys.com/news/updates
 ```
 
 ```json
@@ -51,7 +62,7 @@ GET http://lodestone.raelys.com/news/updates
 ## Subscribe
 
 ```
-POST http://lodestone.raelys.com/news/subscribe
+POST http://na.lodestone.raelys.com/news/subscribe
 ```
 
 * Requires a JSON body
@@ -61,7 +72,7 @@ POST http://lodestone.raelys.com/news/subscribe
 #### Request
 
 ```
-POST http://lodestone.raelys.com/news/subscribe
+POST http://na.lodestone.raelys.com/news/subscribe
 ```
 
 ```json
@@ -93,7 +104,7 @@ POST http://lodestone.raelys.com/news/subscribe
 ## Subscription Status
 
 ```
-GET http://lodestone.raelys.com/news/subscribe
+GET http://na.lodestone.raelys.com/news/subscribe
 ```
 
 ### Query Parameters
@@ -105,7 +116,7 @@ GET http://lodestone.raelys.com/news/subscribe
 ### Examples
 
 ```
-GET http://lodestone.raelys.com/news/subscribe?url=https://discordapp.com/api/webhooks/ID/TOKEN
+GET http://na.lodestone.raelys.com/news/subscribe?url=https://discordapp.com/api/webhooks/ID/TOKEN
 ```
 
 ```json
