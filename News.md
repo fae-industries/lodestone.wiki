@@ -69,7 +69,8 @@ GET http://na.lodestone.raelys.com/news/feed
         "id": "80cd4583bf743600105b947d6906d0909189e479",
         "url": "http://na.finalfantasyxiv.com/lodestone/news/detail/80cd4583bf743600105b947d6906d0909189e479",
         "title": "Regarding Character Creation Restrictions and Statuses of Congested/Preferred Worlds",
-        "time": "2018-10-17T15:00:00Z"
+        "time": "2018-10-17T15:00:00Z",
+        "category": "notices"
     },
     {
         "id": "58e3d1620152eb5e0197b45aac0b337bcc0a580d",
@@ -77,13 +78,15 @@ GET http://na.lodestone.raelys.com/news/feed
         "title": "FINAL FANTASY XIV – The Best Compilation Album Coming Soon!",
         "time": "2018-10-17T07:30:00Z",
         "image": "https://img.finalfantasyxiv.com/t/58e3d1620152eb5e0197b45aac0b337bcc0a580d.png?1539761302",
-        "description": "As part of our celebration of FINAL FANTASY XIV’s fifth anniversary, we asked Warriors of Light all over the world to cast their votes in the Fan Favorite Music Poll. The top 50 songs have been compiled into a brand-new album featuring the game’s main theme, Answers. Pre-order your copy today on the Square Enix Store!."
+        "description": "As part of our celebration of FINAL FANTASY XIV’s fifth anniversary, we asked Warriors of Light all over the world to cast their votes in the Fan Favorite Music Poll. The top 50 songs have been compiled into a brand-new album featuring the game’s main theme, Answers. Pre-order your copy today on the Square Enix Store!.",
+        "category": "topics"
     },
     {
         "id": "6eb79fe84fab56bcd08e26c3388a0d4a1649f932",
         "url": "http://na.finalfantasyxiv.com/lodestone/news/detail/6eb79fe84fab56bcd08e26c3388a0d4a1649f932",
         "title": "Recovery from \"PSN\" Technical Difficulties (Oct. 16)",
-        "time": "2018-10-17T01:49:40Z"
+        "time": "2018-10-17T01:49:40Z",
+        "category": "status"
     }
 ]
 ```
