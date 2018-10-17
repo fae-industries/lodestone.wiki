@@ -23,3 +23,14 @@ If-Modified-Since: Tue, 28 Aug 2018 19:50:47 GMT
 ```
 
 the API will return a status of `304 Not Modified`. If we replace this date with the last time we called the API, we can easily determine if there are any new updates we need to handle.
+
+### Localization
+Data is available for each category in all of the locales supported by the official Lodestone:
+
+* NA
+* EU
+* FR
+* DE
+* JP
+
+The examples in this wiki use the NA locale. To use a different locale, simply replace `na` in the request URL with your preferred locale.
