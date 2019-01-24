@@ -4,7 +4,7 @@ This wiki is used to document the API available for this project. Detailed infor
 
 ### Headers
 
-The data served by this API is fetched from the official Lodestone every 15 minutes and then cached. More specifically, it is fetched at :05, :20, :35, and :50. These timings are subject to change. See [here](https://github.com/mattantonelli/lodestone/blob/master/lib/scheduler.rb#L12) to verify the latest timings. Because the data is cached, you can use request headers to speed up your API calls. Below is an example of response headers from the API:
+The data served by this API is fetched from the official Lodestone every 10 minutes and then cached. More specifically, it is fetched at :05, :15, :25, :35, :45, and :55. These timings are subject to change. See [here](https://github.com/mattantonelli/lodestone/blob/master/lib/scheduler.rb#L12) to verify the latest timings. Because the data is cached, you can use request headers to speed up your API calls. Below is an example of response headers from the API:
 
 ```
 Cache-Control →must-revalidate, max-age=853
