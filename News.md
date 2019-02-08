@@ -91,6 +91,32 @@ GET http://na.lodestone.raelys.com/news/feed
 ]
 ```
 
+## All News
+
+```
+GET http://na.lodestone.raelys.com/news/all
+```
+
+### Description
+Provides the latest news for all categories.
+
+### Examples
+
+```
+GET http://na.lodestone.raelys.com/news/all
+```
+
+```json
+{
+    "topics": [ ... ],
+    "notices": [ ... ],
+    "maintenance": [ ... ],
+    "updates": [ ... ],
+    "status": [ ... ],
+    "developers": [ ... ]
+}
+```
+
 ## Subscribe
 
 ```
