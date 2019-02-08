@@ -108,12 +108,12 @@ GET http://na.lodestone.raelys.com/news/all
 
 ```json
 {
-    "topics": [ ... ],
-    "notices": [ ... ],
-    "maintenance": [ ... ],
-    "updates": [ ... ],
-    "status": [ ... ],
-    "developers": [ ... ]
+    "topics": [],
+    "notices": [],
+    "maintenance": [],
+    "updates": [],
+    "status": [],
+    "developers": []
 }
 ```
 
