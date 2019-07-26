@@ -1,7 +1,7 @@
 ## Latest News
 
 ```
-GET http://na.lodestone.raelys.com/news/:category
+GET http://na.lodestonenews.com/news/:category
 ```
 
 ### Description
@@ -17,7 +17,7 @@ Returns the latest news for the given category. Available categories include:
 ### Examples
 
 ```
-GET http://na.lodestone.raelys.com/news/topics
+GET http://na.lodestonenews.com/news/topics
 ```
 
 ```json
@@ -34,7 +34,7 @@ GET http://na.lodestone.raelys.com/news/topics
 ```
 
 ```
-GET http://na.lodestone.raelys.com/news/updates
+GET http://na.lodestonenews.com/news/updates
 ```
 
 ```json
@@ -51,7 +51,7 @@ GET http://na.lodestone.raelys.com/news/updates
 ## News Feed
 
 ```
-GET http://na.lodestone.raelys.com/news/feed
+GET http://na.lodestonenews.com/news/feed
 ```
 
 ### Description
@@ -60,7 +60,7 @@ Provides the latest news for each category, including the Developers' Blog. The 
 ### Examples
 
 ```
-GET http://na.lodestone.raelys.com/news/feed
+GET http://na.lodestonenews.com/news/feed
 ```
 
 ```json
@@ -94,7 +94,7 @@ GET http://na.lodestone.raelys.com/news/feed
 ## All News
 
 ```
-GET http://na.lodestone.raelys.com/news/all
+GET http://na.lodestonenews.com/news/all
 ```
 
 ### Description
@@ -103,7 +103,7 @@ Provides the latest news for all categories.
 ### Examples
 
 ```
-GET http://na.lodestone.raelys.com/news/all
+GET http://na.lodestonenews.com/news/all
 ```
 
 ```json
