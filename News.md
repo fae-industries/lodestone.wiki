@@ -50,7 +50,7 @@ GET http://na.lodestonenews.com/news/maintenance
 ]
 ```
 
-**Note:** Start and end times are only available for NA and EU maintenance.
+**Note:** Start and end times are only available for NA, EU, and DE maintenance.
 
 ```
 GET http://na.lodestonenews.com/news/updates
